@@ -154,3 +154,7 @@ http://localhost:3000
 **Emmanuel Jason (Empyrean)**
 
 Built as a portfolio project demonstrating modern HR management system design and development using Next.js and TypeScript.
+
+## Demo Credentials
+Email: admin@empyreanhrm.com
+Password: Password123
